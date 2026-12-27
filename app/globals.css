@@ -5,3 +5,13 @@
 
 .brand-icon{font-family:inherit;font-size:12px;letter-spacing:-.5px;flex-shrink:0}
 @media(max-width:620px){.brand-icon{font-size:10px}}
+
+/* Larger customer instructions and form text. */
+.request-card .hint,.request-card .question p,.request-card .done p,.request-card .collection-reminder{font-size:15px;font-weight:700;line-height:2}
+.request-card .choice,.request-card label,.request-card .primary,.request-card .text-button{font-size:14px;font-weight:700}
+.request-card input{font-size:16px;font-weight:600}
+.request-card input::placeholder{font-size:13px;font-weight:400}
+.request-card .form-heading{font-size:13px;font-weight:700;flex-wrap:wrap}
+.request-card .form-heading span+span{font-size:11px}
+.packet-total{margin-left:auto;border-left:1px solid #cdd9bd;padding-left:24px}
+@media(max-width:620px){.stat{flex-wrap:wrap}.packet-total{margin-left:0;width:100%;padding-left:0;padding-top:18px;border-left:0;border-top:1px solid #cdd9bd}.request-card .hint,.request-card .done p{font-size:14px}}

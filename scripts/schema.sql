@@ -6,3 +6,7 @@ CREATE TABLE IF NOT EXISTS requests (
   created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
   UNIQUE (request_date, phone)
 );
+
+ALTER TABLE requests
+  ADD COLUMN IF NOT EXISTS quantity INTEGER NOT NULL DEFAULT 1
+  CHECK (quantity >= 1);

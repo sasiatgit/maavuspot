@@ -16,5 +16,4 @@
 .packet-total{margin-left:auto;border-left:1px solid #cdd9bd;padding-left:24px}
 @media(max-width:620px){.stat{flex-wrap:wrap}.packet-total{margin-left:0;width:100%;padding-left:0;padding-top:18px;border-left:0;border-top:1px solid #cdd9bd}.request-card .hint,.request-card .done p{font-size:14px}}
 
-.date-filter .today-link{font-size:12px;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:620px){.date-filter{flex-wrap:wrap}}

@@ -17,7 +17,6 @@ export default function AdminDateFilter({ date }: { date: string }) {
         }}
       />
       <button type="submit">காட்டு →</button>
-      <a className="today-link" href="/admin/sivakan">இன்று</a>
     </form>
   );
 }
